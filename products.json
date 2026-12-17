@@ -2557,22 +2557,19 @@
           "id": "purple-amethyst",
           "label": "Purple / Amethyst",
           "swatch": "#b8895c",
-          "image": "assets/crystals.jpeg",
-          "soldOut": true
+          "image": "assets/crystals.jpeg"
         },
         {
           "id": "pink-rose-quartz",
           "label": "Pink / Rose Quartz",
           "swatch": "#b8895c",
-          "image": "assets/crystals.jpeg",
-          "soldOut": true
+          "image": "assets/crystals.jpeg"
         },
         {
           "id": "turquoise-turquoise-stone",
           "label": "Turquoise / Turquoise Stone",
           "swatch": "#b8895c",
-          "image": "assets/crystals.jpeg",
-          "soldOut": true
+          "image": "assets/crystals.jpeg"
         },
         {
           "id": "brown-tigers-eye",
@@ -2584,8 +2581,7 @@
           "id": "green-jade",
           "label": "Green / Jade",
           "swatch": "#b8895c",
-          "image": "assets/crystals.jpeg",
-          "soldOut": true
+          "image": "assets/crystals.jpeg"
         },
         {
           "id": "green-aventurine",
@@ -2597,29 +2593,25 @@
           "id": "multicolor-agate",
           "label": "Multicolor / Agate",
           "swatch": "#b8895c",
-          "image": "assets/crystals.jpeg",
-          "soldOut": true
+          "image": "assets/crystals.jpeg"
         },
         {
           "id": "white-moonstone",
           "label": "White / Moonstone",
           "swatch": "#b8895c",
-          "image": "assets/crystals.jpeg",
-          "soldOut": true
+          "image": "assets/crystals.jpeg"
         },
         {
           "id": "blue-lapis-lazuli",
           "label": "Blue / Lapis Lazuli",
           "swatch": "#b8895c",
-          "image": "assets/crystals.jpeg",
-          "soldOut": true
+          "image": "assets/crystals.jpeg"
         },
         {
           "id": "natural-natural-stone",
           "label": "Natural / Natural Stone",
           "swatch": "#b8895c",
-          "image": "assets/crystals.jpeg",
-          "soldOut": true
+          "image": "assets/crystals.jpeg"
         }
       ],
       "alsoIn": [
