@@ -2551,52 +2551,81 @@
       "image": "assets/crystals.jpeg",
       "description": "Oxidized silver serpent.",
       "category": "bracelets",
-      "badge": "OUT OF STOCK",
+      "badge": "NEW",
       "variants": [
         {
           "id": "purple-amethyst",
-          "label": "Purple / Amethyst"
+          "label": "Purple / Amethyst",
+          "swatch": "#b8895c",
+          "image": "assets/crystals.jpeg",
+          "soldOut": true
         },
         {
           "id": "pink-rose-quartz",
-          "label": "Pink / Rose Quartz"
+          "label": "Pink / Rose Quartz",
+          "swatch": "#b8895c",
+          "image": "assets/crystals.jpeg",
+          "soldOut": true
         },
         {
           "id": "turquoise-turquoise-stone",
-          "label": "Turquoise / Turquoise Stone"
+          "label": "Turquoise / Turquoise Stone",
+          "swatch": "#b8895c",
+          "image": "assets/crystals.jpeg",
+          "soldOut": true
         },
         {
           "id": "brown-tigers-eye",
-          "label": "Brown / Tiger's Eye"
+          "label": "Brown / Tiger's Eye",
+          "swatch": "#b8895c",
+          "image": "assets/crystals.jpeg"
         },
         {
           "id": "green-jade",
-          "label": "Green / Jade"
+          "label": "Green / Jade",
+          "swatch": "#b8895c",
+          "image": "assets/crystals.jpeg",
+          "soldOut": true
         },
         {
           "id": "green-aventurine",
-          "label": "Green / Aventurine"
+          "label": "Green / Aventurine",
+          "swatch": "#b8895c",
+          "image": "assets/crystals.jpeg"
         },
         {
           "id": "multicolor-agate",
-          "label": "Multicolor / Agate"
+          "label": "Multicolor / Agate",
+          "swatch": "#b8895c",
+          "image": "assets/crystals.jpeg",
+          "soldOut": true
         },
         {
           "id": "white-moonstone",
-          "label": "White / Moonstone"
+          "label": "White / Moonstone",
+          "swatch": "#b8895c",
+          "image": "assets/crystals.jpeg",
+          "soldOut": true
         },
         {
           "id": "blue-lapis-lazuli",
-          "label": "Blue / Lapis Lazuli"
+          "label": "Blue / Lapis Lazuli",
+          "swatch": "#b8895c",
+          "image": "assets/crystals.jpeg",
+          "soldOut": true
         },
         {
           "id": "natural-natural-stone",
-          "label": "Natural / Natural Stone"
+          "label": "Natural / Natural Stone",
+          "swatch": "#b8895c",
+          "image": "assets/crystals.jpeg",
+          "soldOut": true
         }
       ],
       "alsoIn": [
         "boho"
-      ]
+      ],
+      "createdAt": "2026-12-17T16:32:29.457Z"
     },
     {
       "id": "brac_2",
