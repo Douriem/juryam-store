@@ -42,11 +42,11 @@
     {
       "id": "neck_4",
       "name": "Stone Necklace",
-      "price": 2500,
+      "price": 1400,
       "image": "assets/pearl-crystal-necklace.png",
       "description": "Natural stone and pearl necklace.",
       "category": "necklaces",
-      "badge": "OUT OF STOCK",
+      "badge": "NEW",
       "variants": [
         {
           "id": "gold-gold-plated",
