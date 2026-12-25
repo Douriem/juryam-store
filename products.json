@@ -42,7 +42,7 @@
     {
       "id": "neck_4",
       "name": "Stone Necklace",
-      "price": 1400,
+      "price": 2500,
       "image": "assets/pearl-crystal-necklace.png",
       "description": "Natural stone and pearl necklace.",
       "category": "necklaces",
@@ -50,48 +50,69 @@
       "variants": [
         {
           "id": "gold-gold-plated",
-          "label": "Gold / Gold-Plated"
+          "label": "Gold / Gold-Plated",
+          "swatch": "#b8895c",
+          "image": "assets/pearl-crystal-necklace.png"
         },
         {
           "id": "silver-silver-plated",
-          "label": "Silver / Silver-Plated"
+          "label": "Silver / Silver-Plated",
+          "swatch": "#b8895c",
+          "image": "assets/pearl-crystal-necklace.png"
         },
         {
           "id": "pearl-natural-pearl",
-          "label": "Pearl / Natural Pearl"
+          "label": "Pearl / Natural Pearl",
+          "swatch": "#b8895c",
+          "image": "assets/pearl-crystal-necklace.png"
         },
         {
           "id": "white-white-stone",
-          "label": "White / White Stone"
+          "label": "White / White Stone",
+          "swatch": "#b8895c",
+          "image": "assets/pearl-crystal-necklace.png"
         },
         {
           "id": "pink-rose-quartz",
-          "label": "Pink / Rose Quartz"
+          "label": "Pink / Rose Quartz",
+          "swatch": "#b8895c",
+          "image": "assets/pearl-crystal-necklace.png"
         },
         {
           "id": "purple-amethyst",
-          "label": "Purple / Amethyst"
+          "label": "Purple / Amethyst",
+          "swatch": "#b8895c",
+          "image": "assets/pearl-crystal-necklace.png"
         },
         {
           "id": "green-jade",
-          "label": "Green / Jade"
+          "label": "Green / Jade",
+          "swatch": "#b8895c",
+          "image": "assets/pearl-crystal-necklace.png"
         },
         {
           "id": "blue-turquoise",
-          "label": "Blue / Turquoise"
+          "label": "Blue / Turquoise",
+          "swatch": "#b8895c",
+          "image": "assets/pearl-crystal-necklace.png"
         },
         {
           "id": "black-black-stone",
-          "label": "Black / Black Stone"
+          "label": "Black / Black Stone",
+          "swatch": "#b8895c",
+          "image": "assets/pearl-crystal-necklace.png"
         },
         {
           "id": "multicolor-natural-stones",
-          "label": "Multicolor / Natural Stones"
+          "label": "Multicolor / Natural Stones",
+          "swatch": "#b8895c",
+          "image": "assets/pearl-crystal-necklace.png"
         }
       ],
       "alsoIn": [
         "boho"
-      ]
+      ],
+      "createdAt": "2026-12-25T16:50:45.428Z"
     },
     {
       "id": "neck_5",
